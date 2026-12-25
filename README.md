@@ -1,4 +1,12 @@
-# Hey there 👋
+<div align="center">
+ 
+<img src="banner.png" alt="Maimunah Tabassum banner" width="100%"/>
+ 
+# Hey there, I'm Maimunah Tabassum 👋
+ 
+## Frontend-focused MERN Stack Developer
+ 
+📍 Sylhet, Bangladesh
 
 <a href="https://www.linkedin.com/in/maimunah-tabassum/"><img src="https://skillicons.dev/icons?i=linkedin" width="32" alt="LinkedIn"/></a>
 <a href="mailto:maimuna.tabr@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" width="32" alt="Email"/></a>
